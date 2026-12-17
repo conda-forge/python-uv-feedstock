@@ -14,7 +14,7 @@
 schema_version: 1
 
 context:
-  version: "0.13.16"
+  version: "0.13.17"
   python_check_max: "3.15"
 
 package:
@@ -23,7 +23,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/u/uv/uv-${{ version }}.tar.gz
-  sha256: 5c4307b2eeccbd8811ad22f08de7577f996882279d6c8ee9188e02df4bdbfbe7
+  sha256: baa49476290a350c33f8a8f6bd30f66deae914417bdcf8da6ddb4cea8bda39e3
   patches:
     # replaces `maturin` with `setuptools`
     #
